@@ -1,0 +1,17 @@
+id: probe15_network_clusters
+split: dev
+probe: true
+author: assistant
+dataset: airport_network_kk
+row_filter: null
+scope: whole_chart
+eval: nodelink
+request: The clusters in the middle all blur together. Can you make the different groups easier to tell apart?
+annotated_intent: group
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+position_semantics: layout

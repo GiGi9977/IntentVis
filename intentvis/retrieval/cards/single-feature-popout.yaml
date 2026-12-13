@@ -1,0 +1,34 @@
+id: single-feature-popout
+title: Highlight with one unique pre-attentive feature
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - low_salience
+  task:
+  - locate
+  - anomaly
+  - compare
+methods:
+- highlight
+operators:
+- emphasize_targets
+- fade_context
+- label_targets
+sources:
+- ref: Healey & Enns 2012, Attention and Visual Memory in Visualization and Computer Graphics, IEEE TVCG 18(7):1170-1188,
+    doi:10.1109/TVCG.2011.127
+  locator: hue, size, intensity are pre-attentive; conjunctions need serial search; pop-out weakens with heterogeneous distractors
+  evidence: abstract
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: 'rule consistent-colors: one base colour plus one accent for the significant item'
+  evidence: rule_file
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: 'Ch. 5: pop-out'
+  evidence: slides
+guideline: Give targets one distinct feature (typically a saturated accent hue) against muted, uniform context; draw them
+  on top and label them.
+check:
+  metric: target_delta_e
+  op: '>='
+  value: 10

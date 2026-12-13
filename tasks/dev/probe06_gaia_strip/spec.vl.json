@@ -1,0 +1,43 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 20,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "bp_rp",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -1.507662,
+          5.637672
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "BP \u2212 RP (mag)"
+    },
+    "y": {
+      "field": "g_abs",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -2.840458,
+          19.600626
+        ],
+        "nice": false,
+        "zero": false,
+        "reverse": true
+      },
+      "title": "Absolute G (mag)"
+    }
+  }
+}

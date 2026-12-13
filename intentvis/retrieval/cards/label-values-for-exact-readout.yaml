@@ -1,0 +1,22 @@
+id: label-values-for-exact-readout
+title: Write the number when the reader must read it exactly
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - encoding_mismatch
+  task:
+  - compare
+methods:
+- annotate
+operators:
+- label_values
+sources:
+- ref: Few 2004, Show Me the Numbers - Designing Tables and Graphs to Enlighten, Analytics Press (2nd ed. 2012)
+  locator: 'chapter on the roles of tables and graphs: tables serve looking up exact values, graphs show the shape of the data'
+  evidence: secondary
+- ref: Cleveland & McGill 1984, Graphical Perception, JASA 79(387):531-554, doi:10.1080/01621459.1984.10478080
+  locator: 'accuracy ranking: common-scale position > length > angle > area > shading; weak channels give approximate reads only'
+  evidence: abstract
+guideline: When a quantity is drawn with a weak channel (area, colour) and the user needs to read how big it is, print the value
+  next to the mark. Keep the visual encoding, and keep the text legible on its background and clear of neighbouring marks.

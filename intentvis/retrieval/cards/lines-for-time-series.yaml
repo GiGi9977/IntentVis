@@ -1,0 +1,25 @@
+id: lines-for-time-series
+title: Connect sequential time data with lines
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  - bar
+  problem:
+  - hidden_pattern
+  task:
+  - trend
+  data:
+    temporal_x: true
+operators:
+- change_mark
+sources:
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: rule use-lines (from VisGuides)
+  evidence: rule_file
+- ref: 'Yang, Gyarmati, Zeng & Moritz 2023, Draco 2: An Extensible Platform to Model Visualization Design, arXiv:2308.14247;
+    rules: github.com/cmudig/draco2 draco/asp/{hard,soft}.lp'
+  locator: 'soft rule date_not_x: time belongs on x'
+  evidence: rule_file
+guideline: 'Time on x with a trend task: use a line mark so continuity is visible.'

@@ -1,0 +1,26 @@
+id: show-data-quality-explicitly
+title: Show missing, imputed or clipped values explicitly
+kind: recommend
+strength: hard
+applies_when:
+  problem:
+  - data_quality
+operators:
+- annotate_boundary
+forbids:
+- bounded_jitter
+- sample_or_filter
+sources:
+- ref: Song & Szafir 2019, Where's My Data? Evaluating Visualizations with Missing Data, IEEE TVCG 25(1):914-924, doi:10.1109/TVCG.2018.2864914
+  locator: 'Sec. 5-8: mark imputed values distinctly and keep continuity; silent gaps and zero-filling mislead'
+  evidence: full_text
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: 'rule mind-the-gap: gaps must be shown, not interpolated over'
+  evidence: rule_file
+guideline: 'Data-quality artefacts must be visible as such: mark them, do not hide, fill with fabricated values, or silently
+  drop them.'
+operationalization: 'extension to clipped/censored values (ours): keep values, add a reference rule and a note at the boundary'
+check:
+  metric: boundary_annotation_present
+  op: ==
+  value: true

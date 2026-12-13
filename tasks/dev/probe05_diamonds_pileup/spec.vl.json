@@ -1,0 +1,42 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 20,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "carat",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0.0557,
+          5.1543
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Carat"
+    },
+    "y": {
+      "field": "price",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -228.91,
+          19377.91
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Price (USD)"
+    }
+  }
+}

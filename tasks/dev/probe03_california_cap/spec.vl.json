@@ -1,0 +1,42 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 20,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "MedInc",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0.064894,
+          15.435106
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Median income ($10k)"
+    },
+    "y": {
+      "field": "MedHouseVal",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0.004489,
+          5.145511
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Median house value ($100k)"
+    }
+  }
+}

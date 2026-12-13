@@ -1,0 +1,38 @@
+id: scheme-type-matches-data
+title: Sequential, diverging or categorical by data type; no rainbow for ordered values
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - encoding_mismatch
+  - hidden_pattern
+  - hidden_structure
+operators:
+- change_color_scheme
+sources:
+- ref: 'Harrower & Brewer 2003, ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps, The Cartographic Journal
+    40(1):27-37, doi:10.1179/000870403235002042'
+  locator: sequential for ordered data, diverging with a meaningful midpoint, qualitative for nominal
+  evidence: abstract
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: 'Ch. 5 expressiveness: magnitude channels for ordered, identity channels for categorical'
+  evidence: slides
+- ref: Borland & Taylor 2007, Rainbow Color Map (Still) Considered Harmful, IEEE Computer Graphics and Applications 27(2):14-17,
+    doi:10.1109/MCG.2007.323435
+  locator: 'abstract: rainbow map is a poor choice for ordered data (no perceptual order, artificial boundaries); better maps
+    recommended'
+  evidence: abstract
+- ref: 'Rogowitz & Treinish 1998, Data Visualization: The End of the Rainbow, IEEE Spectrum 35(12):52-59, doi:10.1109/6.736450'
+  locator: 'abstract: perceptual principles for colormap choice; rainbow as a problematic default'
+  evidence: abstract
+- ref: 'Liu & Heer 2018, Somewhere Over the Rainbow: An Empirical Assessment of Quantitative Colormaps, ACM CHI 2018, doi:10.1145/3173574.3174172'
+  locator: 'abstract: weaknesses of rainbow colormaps; luminance ramps and perceptually uniform multi-hue maps'
+  evidence: abstract
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: rule no-rainbow-color-map (the rule file attributes it to "Borland & Russell"; the paper is Borland & Taylor 2007)
+  evidence: rule_file
+guideline: 'Ordered values: a sequential ramp that is ordered in lightness; values around a meaningful midpoint: diverging;
+  categories: qualitative hues. Do not encode ordered magnitude with a rainbow (hue-cycling) ramp: it has no perceptual order
+  and creates false boundaries.'
+operationalization: 'scope of the rainbow rule: ordered magnitudes. Counterpoint noted: Ware, Stone & Szafir 2023 (IEEE CG&A),
+  "Rainbow Colormaps Are Not All Bad", argue some uses are acceptable; we keep the rule for ordered-magnitude encodings.'

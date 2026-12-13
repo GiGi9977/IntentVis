@@ -1,0 +1,27 @@
+id: probe13_network_hairball
+split: dev
+probe: true
+author: assistant
+dataset: airport_network
+row_filter: null
+scope: whole_chart
+eval: nodelink
+request: The middle of this network is a mess, a lot of airports overlap each other. Can you spread them out?
+annotated_intent: declutter
+special_entities:
+  source: given
+  kind: must_stay_visible
+  reason: top-10 hubs by degree
+  ids:
+  - n3682
+  - n3830
+  - n3364
+  - n507
+  - n1382
+  - n340
+  - n3484
+  - n3670
+  - n3797
+  - n580
+is_conflict: false
+position_semantics: layout

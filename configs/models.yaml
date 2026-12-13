@@ -1,0 +1,18 @@
+# Model roles (agent.md §3 "LLM backend"). Dated snapshots only — never floating aliases.
+# All experimental conditions use the SAME profile so comparisons are fair.
+profiles:
+  main:                     # used for reported experiments
+    model: gpt-5.5-2026-04-23
+    reasoning_effort: medium
+  smoke:                    # cheap end-to-end checks while developing
+    model: gpt-5.4-mini-2026-03-17
+    reasoning_effort: low
+
+default_profile: smoke
+
+# USD per 1M tokens. Fill in from the OpenAI pricing page; when a model is missing here the
+# runner still logs token counts and reports cost as null (never guessed).
+prices_per_mtok: {}
+#  gpt-5.5-2026-04-23: {input: ..., cached_input: ..., output: ...}
+
+cache_dir: .cache.nosync/llm

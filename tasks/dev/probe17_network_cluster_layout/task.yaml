@@ -1,0 +1,17 @@
+id: probe17_network_cluster_layout
+split: dev
+probe: true
+author: assistant
+dataset: airport_network_kk
+row_filter: null
+scope: whole_chart
+eval: nodelink
+request: The way the clusters are distributed in this network doesn't look reasonable. Can you fix it?
+annotated_intent: group
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+position_semantics: layout

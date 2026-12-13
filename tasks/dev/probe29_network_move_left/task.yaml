@@ -1,0 +1,18 @@
+id: probe29_network_move_left
+split: dev
+probe: true
+author: assistant
+dataset: airport_network_kk
+row_filter: null
+scope: whole_chart
+eval: nodelink
+is_conflict: false
+position_semantics: layout
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+request: Some of the airports on the left have drifted away from the others. Can you make them stand out more clearly
+  from the central cluster?
+annotated_intent: relayout

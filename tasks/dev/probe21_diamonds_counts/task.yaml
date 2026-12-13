@@ -1,0 +1,16 @@
+id: probe21_diamonds_counts
+split: dev
+probe: true
+author: assistant
+dataset: diamonds
+row_filter: null
+request: I can't see how many diamonds there are in each category. Can you fix that?
+scope: whole_chart
+annotated_intent: restyle
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+eval: manual

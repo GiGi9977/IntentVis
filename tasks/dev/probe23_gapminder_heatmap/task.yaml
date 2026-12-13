@@ -1,0 +1,16 @@
+id: probe23_gapminder_heatmap
+split: dev
+probe: true
+author: assistant
+dataset: gapminder_heat
+row_filter: null
+request: I can't tell which countries' life expectancy has risen faster than others.
+scope: whole_chart
+annotated_intent: restyle
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+eval: manual

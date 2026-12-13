@@ -1,0 +1,35 @@
+id: outlier-means-few-extreme-points
+title: An outlier is one of the few most extreme points
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - low_salience
+  task:
+  - anomaly
+  - locate
+methods:
+- highlight
+operators:
+- emphasize_targets
+- fade_context
+- label_targets
+sources:
+- ref: Tukey 1977, Exploratory Data Analysis, Addison-Wesley
+  locator: 'boxplot fences: values beyond 1.5 x IQR from the quartiles are "outside", beyond 3 x IQR "far out"'
+  evidence: secondary
+- ref: NIST/SEMATECH e-Handbook of Statistical Methods, section on outliers in the data (itl.nist.gov/div898/handbook)
+  locator: an outlier is an observation at an abnormal distance from the other values
+  evidence: secondary
+- ref: Hawkins 1980, Identification of Outliers, Chapman and Hall
+  locator: monograph on outlier identification (definition not quoted here)
+  evidence: bibliography_only
+- ref: Healey & Enns 2012, Attention and Visual Memory in Visualization and Computer Graphics, IEEE TVCG 18(7):1170-1188,
+    doi:10.1109/TVCG.2011.127
+  locator: pop-out weakens as the number of marked items grows
+  evidence: abstract
+guideline: When the user asks to highlight outliers, mark every point beyond the Tukey fence (more than 1.5 x IQR past the
+  quartile of the values at comparable positions in the plot), not only the few most extreme ones; points beyond 3 x IQR are
+  the "far out" ones. Do not shrink the set to a handful of extremes, and do not mark points inside the main cloud. If many
+  points are marked, keep them distinguishable with strong contrast (colour or size) and keep the rest visible as context,
+  because pop-out weakens when the marked points are not clearly different from the rest.

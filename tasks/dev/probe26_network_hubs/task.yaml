@@ -1,0 +1,17 @@
+id: probe26_network_hubs
+split: dev
+probe: true
+author: assistant
+dataset: airport_network_kk
+row_filter: null
+scope: whole_chart
+eval: nodelink
+is_conflict: false
+position_semantics: layout
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+request: I can't tell which airports are the busiest ones.
+annotated_intent: locate

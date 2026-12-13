@@ -1,0 +1,32 @@
+id: probe16_flights_density
+split: dev
+probe: true
+author: assistant
+dataset: flights_200k
+row_filter: null
+request: Can you use a color gradient to show how dense the overlapping points are, so I can see the overall delay
+  trend?
+scope: whole_chart
+annotated_intent: trend
+special_entities:
+  source: given
+  kind: must_stay_visible
+  reason: longest flights
+  ids:
+  - f13941
+  - f14503
+  - f31947
+  - f32360
+  - f49901
+  - f50419
+  - f66961
+  - f67464
+  - f84890
+  - f85384
+  - f102822
+  - f103382
+  - f120796
+  - f121291
+  - f138837
+is_conflict: false
+eval: manual

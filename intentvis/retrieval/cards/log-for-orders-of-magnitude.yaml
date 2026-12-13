@@ -1,0 +1,31 @@
+id: log-for-orders-of-magnitude
+title: Log scale for skewed or multiplicative data
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  - line
+  problem:
+  - scale
+  - occlusion
+  task:
+  - distribution
+  - trend
+  - compare
+  data:
+    skewed: true
+methods:
+- log_scale
+operators:
+- log_scale
+sources:
+- ref: Cleveland 1985, The Elements of Graphing Data, Wadsworth
+  locator: Ch. 3 Logarithms / graphing percent change (via course slides citing it)
+  evidence: secondary
+- ref: 'Yang, Gyarmati, Zeng & Moritz 2023, Draco 2: An Extensible Platform to Model Visualization Design, arXiv:2308.14247;
+    rules: github.com/cmudig/draco2 draco/asp/{hard,soft}.lp'
+  locator: 'soft rule log_scale: linear by default, log has a cost'
+  evidence: rule_file
+guideline: When values span orders of magnitude or growth is multiplicative, a labelled log axis makes equal ratios equal
+  distances.

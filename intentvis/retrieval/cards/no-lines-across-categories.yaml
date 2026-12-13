@@ -1,0 +1,18 @@
+id: no-lines-across-categories
+title: Do not connect categorical values with lines
+kind: constraint
+strength: hard
+applies_when:
+  data:
+    x_nominal: true
+forbid_text:
+- line mark over a nominal x axis
+sources:
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: rule no-connected-categories
+  evidence: rule_file
+- ref: 'Moritz et al. 2019, Formalizing Visualization Design Knowledge as Constraints (Draco), IEEE TVCG 25(1):438-448, doi:10.1109/TVCG.2018.2865240;
+    rules: github.com/uwdata/draco asp/{hard,soft}.lp'
+  locator: hard rule line_area_with_discrete
+  evidence: rule_file
+guideline: Lines imply order and interpolation; nominal categories have neither.

@@ -1,0 +1,32 @@
+id: smoother-over-noisy-scatter
+title: Overlay a smoother to show the trend and de-emphasise the points
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  problem:
+  - hidden_pattern
+  - occlusion
+  task:
+  - trend
+methods:
+- smooth
+operators:
+- trend_overlay
+- set_opacity_size
+sources:
+- ref: Cleveland 1979, Robust Locally Weighted Regression and Smoothing Scatterplots, JASA 74(368):829-836, doi:10.1080/01621459.1979.10481038
+  locator: adding a smoothed curve improves the information in a scatterplot at little cost; robust to outliers
+  evidence: abstract
+- ref: Micallef, Palmas, Oulasvirta & Weinkauf 2017, Towards Perceptual Optimization of the Visual Design of Scatterplots,
+    IEEE TVCG 23(6):1588-1599, doi:10.1109/TVCG.2017.2674978
+  locator: de-emphasise points with lower opacity
+  evidence: full_text
+guideline: To show how y changes with x in a noisy or dense scatter, draw a robust smooth (LOESS / binned median) on top of
+  de-emphasised points.
+operationalization: binned median per x-bin as the smoother (cheap stand-in for LOESS on large N, ours)
+check:
+  metric: trend_layer_spans_x
+  op: '>='
+  value: 0.9

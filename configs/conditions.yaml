@@ -1,0 +1,8 @@
+# Experimental conditions: reusable agents defined in agents/*.yaml (also runnable via scripts/run_agent.py).
+# The LLM writes the edited spec in all three; they differ only in intent inference and retrieval.
+exec_retries: 2           # compile/render-error retries, all conditions
+
+conditions:
+  E1:  {impl: agent, file: agents/e1.yaml}   # request -> LLM edits spec (no goals, no iteration)
+  E2:  {impl: agent, file: agents/e2.yaml}   # + intent inference incl. goals; goal-measured revision
+  E3:  {impl: agent, file: agents/e3.yaml}   # + retrieved design guideline cards

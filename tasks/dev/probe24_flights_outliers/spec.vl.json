@@ -1,0 +1,42 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 20,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "distance",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          42.3,
+          2363.7
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Distance (miles)"
+    },
+    "y": {
+      "field": "delay",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -65.14,
+          187.14
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Arrival delay (min)"
+    }
+  }
+}

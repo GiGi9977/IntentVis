@@ -1,0 +1,26 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 500,
+  "height": 300,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "timeUnit": "month",
+      "type": "ordinal",
+      "title": "Month"
+    },
+    "y": {
+      "field": "temp_max",
+      "aggregate": "mean",
+      "type": "quantitative",
+      "title": "Mean daily max temp (\u00b0C)"
+    }
+  }
+}

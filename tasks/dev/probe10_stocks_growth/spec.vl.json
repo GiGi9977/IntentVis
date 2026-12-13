@@ -1,0 +1,29 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "line"
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": "Date"
+    },
+    "y": {
+      "field": "price",
+      "type": "quantitative",
+      "title": "Price (USD)"
+    },
+    "color": {
+      "field": "symbol",
+      "type": "nominal",
+      "title": "Symbol"
+    }
+  }
+}

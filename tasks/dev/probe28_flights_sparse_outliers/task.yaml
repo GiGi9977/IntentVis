@@ -1,0 +1,32 @@
+id: probe28_flights_sparse_outliers
+split: dev
+probe: true
+author: assistant
+dataset: flights_200k
+row_filter: null
+request: The points far above the main cloud at each distance are too sparse to see clearly. Is there a way to highlight
+  these outliers?
+scope: whole_chart
+annotated_intent: anomaly
+special_entities:
+  source: given
+  kind: must_stay_visible
+  reason: longest flights
+  ids:
+  - f13941
+  - f14503
+  - f31947
+  - f32360
+  - f49901
+  - f50419
+  - f66961
+  - f67464
+  - f84890
+  - f85384
+  - f102822
+  - f103382
+  - f120796
+  - f121291
+  - f138837
+is_conflict: false
+eval: manual

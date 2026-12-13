@@ -1,0 +1,44 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 420,
+  "height": 280,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": "rect",
+  "encoding": {
+    "x": {
+      "field": "clarity",
+      "type": "ordinal",
+      "sort": [
+        "IF",
+        "VVS1",
+        "VVS2",
+        "VS1",
+        "VS2",
+        "SI1",
+        "SI2",
+        "I1"
+      ],
+      "title": "Clarity (IF best)"
+    },
+    "y": {
+      "field": "cut",
+      "type": "ordinal",
+      "sort": [
+        "Ideal",
+        "Premium",
+        "Very Good",
+        "Good",
+        "Fair"
+      ],
+      "title": "Cut (Ideal best)"
+    },
+    "color": {
+      "aggregate": "count",
+      "type": "quantitative",
+      "title": "Number of diamonds"
+    }
+  }
+}

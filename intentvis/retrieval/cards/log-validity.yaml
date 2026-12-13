@@ -1,0 +1,23 @@
+id: log-validity
+title: Log scale only for positive continuous data, never bars
+kind: constraint
+strength: hard
+applies_when:
+  data:
+    has_nonpositive: true
+forbids:
+- log_scale
+sources:
+- ref: 'Moritz et al. 2019, Formalizing Visualization Design Knowledge as Constraints (Draco), IEEE TVCG 25(1):438-448, doi:10.1109/TVCG.2018.2865240;
+    rules: github.com/uwdata/draco asp/{hard,soft}.lp'
+  locator: hard rules log_non_positive, log_zero, log_discrete
+  evidence: rule_file
+- ref: 'Yang, Gyarmati, Zeng & Moritz 2023, Draco 2: An Extensible Platform to Model Visualization Design, arXiv:2308.14247;
+    rules: github.com/cmudig/draco2 draco/asp/{hard,soft}.lp'
+  locator: hard rules log_zero_included, area_bar_with_log
+  evidence: rule_file
+- ref: 'Chen et al. 2022, VizLinter: A Linter and Fixer Framework for Data Visualization, IEEE TVCG 28(1):206-216, doi:10.1109/TVCG.2021.3114804;
+    rules: github.com/idvxlab/vega-lite-linter docs/source/rule.rst'
+  locator: rules log_non_positive, log_zero, log_discrete
+  evidence: rule_file
+guideline: Log is undefined for zero/negative values and breaks the length meaning of bars and areas.

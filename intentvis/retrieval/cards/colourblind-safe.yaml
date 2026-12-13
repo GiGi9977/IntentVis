@@ -1,0 +1,15 @@
+id: colourblind-safe
+title: Colour-blind-safe and lightness-varying palettes
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - encoding_mismatch
+  - style
+operators:
+- change_color_scheme
+sources:
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: rules colorblind-friend-colors, no-red-green, printable-colors
+  evidence: rule_file
+guideline: Avoid red-green contrasts; vary lightness as well as hue so categories survive colour-vision deficiency and greyscale.

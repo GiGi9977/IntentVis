@@ -1,0 +1,62 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 420,
+  "height": 320,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "square",
+    "opacity": 1
+  },
+  "encoding": {
+    "x": {
+      "field": "color",
+      "type": "ordinal",
+      "sort": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "title": "Colour (D best)"
+    },
+    "y": {
+      "field": "clarity",
+      "type": "ordinal",
+      "sort": [
+        "IF",
+        "VVS1",
+        "VVS2",
+        "VS1",
+        "VS2",
+        "SI1",
+        "SI2",
+        "I1"
+      ],
+      "title": "Clarity (IF best)"
+    },
+    "size": {
+      "aggregate": "count",
+      "type": "quantitative",
+      "title": "Number of diamonds",
+      "scale": {
+        "type": "sqrt",
+        "range": [
+          30,
+          2200
+        ]
+      }
+    },
+    "color": {
+      "field": "price",
+      "aggregate": "mean",
+      "type": "quantitative",
+      "title": "Mean price (USD)"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+[project]
+name = "intentvis"
+version = "0.1.0"
+description = "Intent-aware modification of dense data visualizations with LLM agents (CS592)"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "pyarrow",
+  "pydantic>=2.7",
+  "scikit-learn>=1.5",
+  "vl-convert-python>=1.6",
+  "pillow",
+  "matplotlib",
+  "pyyaml",
+  "networkx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+llm = ["openai>=1.50"]
+projection = ["umap-learn", "openTSNE"]
+
+[tool.setuptools.packages.find]
+include = ["intentvis*", "evaluation*", "baselines*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

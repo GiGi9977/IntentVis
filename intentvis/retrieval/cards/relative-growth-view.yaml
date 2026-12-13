@@ -1,0 +1,22 @@
+id: relative-growth-view
+title: Compare growth on a common relative basis
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - line
+  problem:
+  - scale
+  task:
+  - compare
+  - trend
+operators:
+- log_scale
+- index_to_baseline
+sources:
+- ref: Cleveland 1985, The Elements of Graphing Data, Wadsworth
+  locator: graphing percent change; log for multiplicative change
+  evidence: secondary
+guideline: 'Series at different levels hide relative growth: use a labelled log axis (values kept) or index to a common start
+  (re-expression; needs consent).'
+operationalization: indexing is authorized-tier (changes plotted values)

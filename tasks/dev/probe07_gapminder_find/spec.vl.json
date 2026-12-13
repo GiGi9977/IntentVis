@@ -1,0 +1,43 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 20,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "gdp_per_capita",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          339.822072,
+          176056.353
+        ],
+        "nice": false,
+        "zero": false,
+        "type": "log"
+      },
+      "title": "GDP per capita (int-$)"
+    },
+    "y": {
+      "field": "life_expectancy",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          9.07616,
+          87.48224
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Life expectancy (years)"
+    }
+  }
+}

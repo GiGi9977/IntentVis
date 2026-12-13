@@ -1,0 +1,36 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 400,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "line",
+    "strokeWidth": 1,
+    "opacity": 0.6
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "format": "d"
+      },
+      "title": "Year"
+    },
+    "y": {
+      "field": "co2",
+      "type": "quantitative",
+      "title": "CO\u2082 emissions (Mt)"
+    },
+    "detail": {
+      "field": "country",
+      "type": "nominal"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+id: no-size-for-nominal
+title: 'Size implies order: not for categories'
+kind: constraint
+strength: hard
+applies_when: {}
+forbid_text:
+- size channel for a nominal field
+- size for data that crosses zero
+sources:
+- ref: 'Moritz et al. 2019, Formalizing Visualization Design Knowledge as Constraints (Draco), IEEE TVCG 25(1):438-448, doi:10.1109/TVCG.2018.2865240;
+    rules: github.com/uwdata/draco asp/{hard,soft}.lp'
+  locator: hard rules size_nominal, size_negative
+  evidence: rule_file
+- ref: 'Chen et al. 2022, VizLinter: A Linter and Fixer Framework for Data Visualization, IEEE TVCG 28(1):206-216, doi:10.1109/TVCG.2021.3114804;
+    rules: github.com/idvxlab/vega-lite-linter docs/source/rule.rst'
+  locator: rules size_nominal, size_negative
+  evidence: rule_file
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: Ch. 5 expressiveness
+  evidence: slides
+guideline: Use identity channels (hue, shape, region) for categories.

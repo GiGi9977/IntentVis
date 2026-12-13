@@ -1,0 +1,17 @@
+# E3 — intent inference + RAG: as E2, plus design-guideline cards retrieved for the inferred intent
+# are given to the editing LLM.
+name: E3-intent-rag
+description: As E2, plus retrieved design guideline cards (recommendations and constraints) for the inferred intent.
+model_profile: smoke
+intent: true
+rag: true
+retrieval:
+  cards: intentvis/retrieval/cards   # card library (YAML files)
+  k: 6                               # recommendation cards passed to the editor
+goal_rounds: 2
+exec_retries: 2
+prompts:
+  understand: intent_understand.md
+  refine: target_refine.md        # reconsider WHICH rows are the target, now that guidelines are retrieved
+  plan: plan.md                   # design plan from intent + data context (+ cards in E3)
+  edit: intent_edit.md

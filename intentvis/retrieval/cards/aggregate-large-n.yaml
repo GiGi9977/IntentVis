@@ -1,0 +1,38 @@
+id: aggregate-large-n
+title: Bin or contour very large scatterplots
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  problem:
+  - occlusion
+  - hidden_pattern
+  task:
+  - distribution
+  - trend
+  data:
+    n_rows_gt: 50000
+methods:
+- aggregate
+operators:
+- hexbin_aggregate
+- density_contours
+sources:
+- ref: Carr, Littlefield, Nicholson & Littlefield 1987, Scatterplot Matrix Techniques for Large N, JASA 82(398):424-436, doi:10.2307/2289444
+  locator: hexagon binning for large N
+  evidence: secondary
+- ref: 'Moritz et al. 2019, Formalizing Visualization Design Knowledge as Constraints (Draco), IEEE TVCG 25(1):438-448, doi:10.1109/TVCG.2018.2865240;
+    rules: github.com/uwdata/draco asp/{hard,soft}.lp'
+  locator: 'soft rule position_entropy: >100 distinct continuous values with low entropy overplot unless aggregated'
+  evidence: rule_file
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: 'rule collision-handling: overlapping marks should be handled (hexbin, spacing)'
+  evidence: rule_file
+- ref: 'Yang, Gyarmati, Zeng & Moritz 2023, Draco 2: An Extensible Platform to Model Visualization Design, arXiv:2308.14247;
+    rules: github.com/cmudig/draco2 draco/asp/{hard,soft}.lp'
+  locator: 'soft rules bin_high / bin_low: about 8-12 bins'
+  evidence: rule_file
+guideline: For very many points and a distribution/density task, replace points by counts per bin (or contours).
+operationalization: 'authorized: changes what is shown (individual points disappear), so offer it and apply only with consent;
+  N threshold 50k is ours'

@@ -1,0 +1,35 @@
+id: node-overlap-removal
+title: Remove node overlap with minimal displacement
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - nodelink
+  problem:
+  - occlusion
+  data:
+    position_encodes: layout
+methods:
+- relayout
+operators:
+- overlap_removal
+- relayout_spread
+- enlarge_canvas
+sources:
+- ref: Dwyer, Marriott & Stuckey 2005, Fast Node Overlap Removal, Graph Drawing 2005, LNCS, doi:10.1007/11618058_15
+  locator: overlap removal with minimal displacement
+  evidence: abstract
+- ref: Gansner & Hu 2010, Efficient, Proximity-Preserving Node Overlap Removal, JGAA 14(1)
+  locator: proximity-preserving overlap removal (PRISM)
+  evidence: abstract
+- ref: Ellis & Dix 2007, A Taxonomy of Clutter Reduction for Information Visualisation, IEEE TVCG 13(6):1216-1223, doi:10.1109/TVCG.2007.70535
+  locator: avoids overlap vs keeps spatial information trade-off
+  evidence: unverified
+guideline: Separate overlapping nodes while preserving relative positions (the user's mental map); do not re-run the whole
+  layout from scratch.
+operationalization: relayout_spread starts the force layout from current positions as an approximation; target node overlap
+  <= 8% (ours)
+check:
+  metric: node_overlap_share
+  op: <=
+  value: 0.08

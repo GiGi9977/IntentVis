@@ -1,0 +1,34 @@
+id: cluster-revealing-layout
+title: Use a modularity-type layout to reveal communities
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - nodelink
+  problem:
+  - hidden_structure
+  task:
+  - group
+  data:
+    position_encodes: layout
+methods:
+- relayout
+- color_by_group
+operators:
+- relayout_by_group
+- color_by_group
+- fade_inter_group_edges
+sources:
+- ref: Noack 2009, Modularity Clustering is Force-Directed Layout, Physical Review E 79:026102, doi:10.1103/PhysRevE.79.026102
+  locator: 'Sec. III-IV: uniform-edge-length models (e.g. Fruchterman-Reingold) blur clusters; LinLog/modularity energy separates
+    communities'
+  evidence: full_text
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: spatial region > hue for grouping
+  evidence: slides
+guideline: Classic force layouts equalise edge lengths and blur clusters; a modularity-type layout places communities apart,
+  and colour names them.
+check:
+  metric: group_silhouette
+  op: '>='
+  value: 0.5

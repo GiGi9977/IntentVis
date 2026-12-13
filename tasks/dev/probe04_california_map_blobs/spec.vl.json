@@ -1,0 +1,42 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 500,
+  "height": 500,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": {
+    "type": "circle",
+    "size": 20,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "Longitude",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -124.6512,
+          -114.0088
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Longitude"
+    },
+    "y": {
+      "field": "Latitude",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          32.2577,
+          42.2323
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "title": "Latitude"
+    }
+  }
+}

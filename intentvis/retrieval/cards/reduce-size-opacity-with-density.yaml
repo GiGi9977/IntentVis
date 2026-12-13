@@ -1,0 +1,33 @@
+id: reduce-size-opacity-with-density
+title: Smaller, more transparent marks as density grows
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  problem:
+  - occlusion
+  task:
+  - distribution
+  - trend
+  - group
+operators:
+- set_opacity_size
+sources:
+- ref: Micallef, Palmas, Oulasvirta & Weinkauf 2017, Towards Perceptual Optimization of the Visual Design of Scatterplots,
+    IEEE TVCG 23(6):1588-1599, doi:10.1109/TVCG.2017.2674978
+  locator: 'Sec. 8 case studies: optimiser lowers marker size and opacity as N grows / plot shrinks'
+  evidence: full_text
+- ref: Ellis & Dix 2007, A Taxonomy of Clutter Reduction for Information Visualisation, IEEE TVCG 13(6):1216-1223, doi:10.1109/TVCG.2007.70535
+  locator: 'appearance techniques: point size, opacity'
+  evidence: unverified
+- ref: 'Diehl et al. 2018, VisGuides: A Forum for Discussing Visualization Guidelines, EuroVis Short Papers, doi:10.2312/eurovisshort.20181079;
+    forum threads at visguides.org'
+  locator: thread t/1390 (cites Wilke, Fundamentals of Data Visualization, ch. 18)
+  evidence: forum
+guideline: When many marks overlap, reduce marker size and opacity so stacked marks accumulate and density stays readable.
+operationalization: solver searches opacity/size; target saturation_fraction <= 0.25 (provisional threshold, ours)
+check:
+  metric: saturation_fraction
+  op: <=
+  value: 0.25

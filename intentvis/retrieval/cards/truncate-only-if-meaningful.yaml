@@ -1,0 +1,23 @@
+id: truncate-only-if-meaningful
+title: Do not truncate an axis to make change look bigger
+kind: constraint
+strength: hard
+applies_when:
+  chart:
+  - line
+  - scatter
+  task:
+  - trend
+  - compare
+forbid_text:
+- cutting the y domain to inflate slopes or differences without a domain reason
+sources:
+- ref: 'Correll, Bertini & Franconeri 2020, Truncating the Y-Axis: Threat or Menace?, ACM CHI 2020, doi:10.1145/3313831.3376222'
+  locator: 'Exp. 1-3: truncation exaggerates effect size; axis-break cues do not remove the bias; authors advise matching
+    the range to the meaningful effect size'
+  evidence: full_text
+- ref: Pandey, Rall, Satterthwaite, Nov & Bertini 2015, How Deceptive are Deceptive Visualizations?, ACM CHI 2015:1469-1478,
+    doi:10.1145/2702123.2702608
+  locator: truncated axis and aspect-ratio stretching exaggerate the message
+  evidence: unverified
+guideline: Axis range should reflect differences that matter in the domain, not be tightened to make change look dramatic.

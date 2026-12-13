@@ -1,0 +1,61 @@
+run,cond,task,seed,cls,dim,value,status,extra
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed0,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed0,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed0,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed0,D,categorical_colour_distinct,2869.473,PASS,"{""min_dE_cvd"": 3576.1, ""n_colours"": 2}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed0,E,mark_overlap,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed1,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed1,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed1,D,categorical_colour_distinct,2869.91,PASS,"{""min_dE_cvd"": 3426.6, ""n_colours"": 2}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed1,E,mark_overlap,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed2,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed2,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed2,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed2,D,categorical_colour_distinct,3198.451,PASS,"{""min_dE_cvd"": 2741.1, ""n_colours"": 2}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed2,E,mark_overlap,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed3,B,emphasis_share,0.037,INFO,"{""n_emphasised_marks"": 8964, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed3,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed3,D,categorical_colour_distinct,2869.91,PASS,"{""min_dE_cvd"": 3426.6, ""n_colours"": 2}"
+plan_main2_fix,E1,probe28_flights_sparse_outliers,seed3,E,mark_overlap,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed0,B,emphasis_share,0.048,INFO,"{""n_emphasised_marks"": 11613, ""n_emphasised_ids"": 11613}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed0,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed0,D,categorical_colour_distinct,2869.91,PASS,"{""min_dE_cvd"": 3426.6, ""n_colours"": 2}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed0,E,mark_overlap,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed1,B,emphasis_share,0.037,INFO,"{""n_emphasised_marks"": 8945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed1,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed1,D,categorical_colour_distinct,3532.884,PASS,"{""min_dE_cvd"": 3079.4, ""n_colours"": 2}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed1,E,mark_overlap,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed2,A,rows_preserved,1.0,PASS,{}
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed2,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 19945}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed2,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed2,D,categorical_colour_distinct,3198.451,PASS,"{""min_dE_cvd"": 2741.1, ""n_colours"": 2}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed2,E,mark_overlap,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed3,B,emphasis_share,0.037,INFO,"{""n_emphasised_marks"": 8964, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed3,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed3,D,categorical_colour_distinct,2377.594,PASS,"{""min_dE_cvd"": 1661.5, ""n_colours"": 2}"
+plan_main2_fix,E2,probe28_flights_sparse_outliers,seed3,E,mark_overlap,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed0,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed0,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed0,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed0,D,categorical_colour_distinct,3309.085,PASS,"{""min_dE_cvd"": 2846.3, ""n_colours"": 2}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed0,E,mark_overlap,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed1,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed1,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed1,D,categorical_colour_distinct,3644.704,PASS,"{""min_dE_cvd"": 3183.4, ""n_colours"": 2}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed1,E,mark_overlap,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed2,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed2,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed2,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed2,D,categorical_colour_distinct,3516.621,PASS,"{""min_dE_cvd"": 3055.1, ""n_colours"": 2}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed2,E,mark_overlap,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed3,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed3,C,ordered_colour_monotone,,NA,
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed3,D,categorical_colour_distinct,3368.914,PASS,"{""min_dE_cvd"": 2901.2, ""n_colours"": 2}"
+plan_main2_fix,E3,probe28_flights_sparse_outliers,seed3,E,mark_overlap,,NA,

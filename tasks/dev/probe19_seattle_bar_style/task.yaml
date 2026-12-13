@@ -1,0 +1,17 @@
+id: probe19_seattle_bar_style
+split: dev
+probe: true
+author: assistant
+dataset: seattle_weather
+row_filter: null
+request: Can you make the gaps between the bars larger and the bars thinner, and highlight the highest and the lowest
+  bar?
+scope: whole_chart
+annotated_intent: restyle
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+eval: manual

@@ -1,0 +1,16 @@
+id: probe22_diamonds_color_levels
+split: dev
+probe: true
+author: assistant
+dataset: diamonds
+row_filter: null
+request: Most of the cells look almost the same colour. I can't tell how they differ.
+scope: whole_chart
+annotated_intent: restyle
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+eval: manual

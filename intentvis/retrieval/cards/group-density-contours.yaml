@@ -1,0 +1,24 @@
+id: group-density-contours
+title: 'Overlapping groups: per-group density with outliers kept'
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  problem:
+  - occlusion
+  - hidden_structure
+  task:
+  - group
+  - compare
+  data:
+    color_categories_gt: 1
+operators:
+- density_contours
+- facet_by_group
+sources:
+- ref: 'Mayorga & Gleicher 2013, Splatterplots: Overcoming Overdraw in Scatter Plots, IEEE TVCG 19(9):1526-1538, doi:10.1109/TVCG.2013.65'
+  locator: 'abstract: per-class density contours, representative outliers, perceptual blending'
+  evidence: abstract
+guideline: When several coloured groups overplot each other, show each group's density region and keep its outliers explicit,
+  or separate groups into facets.

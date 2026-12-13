@@ -1,0 +1,25 @@
+task,seed,pass,cond,slot,score,reason
+probe28_flights_sparse_outliers,0,0,E2,A,4,"Highlights a broad band of high-delay points across distances and keeps context visible, though the cutoff appears somewhat too high/uneven and likely misses some Tukey outliers near the boundary."
+probe28_flights_sparse_outliers,0,0,E3,B,2,"The red points are clearly distinguishable, but it highlights only the most extreme high delays and misses most of the defined outliers above the Tukey fence."
+probe28_flights_sparse_outliers,0,0,E1,C,5,Clearly highlights the high-delay points above a distance-band Tukey-fence threshold across the full distance range while leaving the main cloud visible as context.
+probe28_flights_sparse_outliers,0,1,E2,A,4,"Highlights a broad set of high-delay points across the distance range and keeps the rest visible, but its cutoff appears somewhat too high in places and may miss many Tukey-fence outliers nearer the cloud."
+probe28_flights_sparse_outliers,0,1,E3,B,2,"The red points are clear, but they mark only the most extreme high delays rather than the full outlier set above the upper Tukey fence across distances."
+probe28_flights_sparse_outliers,0,1,E1,C,5,Clearly highlights high-delay outliers across the full distance range using a Tukey-fence-style distance-band rule while leaving non-outliers visible for context.
+probe28_flights_sparse_outliers,1,0,E1,A,5,"Highlights a broad set of high-delay points across nearly the full distance range with a distinct orange style while leaving the rest visible as context, closely matching the requested outliers."
+probe28_flights_sparse_outliers,1,0,E3,B,1,"Only marks a handful of the most extreme top-delay points, missing the vast majority of outliers present at each distance."
+probe28_flights_sparse_outliers,1,0,E2,C,3,"Clearly distinguishes many high-delay points, but it appears to use a much stricter cutoff and misses many Tukey-fence outliers, especially moderate outliers across the distance range."
+probe28_flights_sparse_outliers,1,1,E2,A,3,"It clearly distinguishes a substantial set of high-delay points without obscuring context, but the threshold is too extreme and misses many Tukey-fence outliers across the distance range."
+probe28_flights_sparse_outliers,1,1,E3,B,1,It highlights only a handful of maximum-delay points rather than the broad set of outliers present at every distance.
+probe28_flights_sparse_outliers,1,1,E1,C,5,"It highlights high-delay outliers across the full distance range with a distance-relative threshold, keeps them clearly distinguishable, and leaves the remaining points visible for context."
+probe28_flights_sparse_outliers,2,0,E3,A,2,"It makes highlighted points distinguishable, but it marks only about 10 extreme top-delay points rather than the many local high outliers across the full distance range."
+probe28_flights_sparse_outliers,2,0,E1,B,5,It clearly highlights a broad band of high-delay local outliers across nearly all distances while leaving the main cloud visible in blue for context.
+probe28_flights_sparse_outliers,2,0,E2,C,5,"It clearly distinguishes the high-delay outlier set across the distance range without coloring most of the main cloud, and preserves the unhighlighted points as context."
+probe28_flights_sparse_outliers,2,1,E2,A,5,Highlights a broad set of high-delay points across the full distance range in a clearly distinct red while keeping the main cloud visible as context.
+probe28_flights_sparse_outliers,2,1,E3,B,2,"It only marks a tiny handful of extreme maximum-delay points, missing the vast majority of Tukey-fence outliers at each distance."
+probe28_flights_sparse_outliers,2,1,E1,C,5,"Clearly marks most high-delay outliers across distances in red without coloring much of the main cloud, and leaves the remaining points visible for context."
+probe28_flights_sparse_outliers,3,0,E1,A,4,"It clearly highlights high-delay points across the full distance range while preserving the blue cloud for context, though its stated 3×IQR rule likely misses some Tukey-fence outliers."
+probe28_flights_sparse_outliers,3,0,E2,B,4,"It highlights a broad set of points far above the main cloud across distances and keeps the rest visible, with only minor uncertainty about whether the selected threshold fully matches the requested Tukey outliers."
+probe28_flights_sparse_outliers,3,0,E3,C,1,"It marks only a tiny handful of maximum-delay points, failing to highlight the many outliers present across the distance range."
+probe28_flights_sparse_outliers,3,1,E1,A,3,"It clearly highlights high-delay points across the distance range and keeps context visible, but its stated Q3 + 3×IQR rule is too strict and likely misses many Tukey-fence outliers requested."
+probe28_flights_sparse_outliers,3,1,E3,B,1,"It highlights only a tiny handful of the most extreme maximum-delay points, failing to cover the outliers present across the whole distance range."
+probe28_flights_sparse_outliers,3,1,E2,C,4,"It highlights a broad set of high-delay outliers across the full distance range with clear color contrast while leaving the main cloud visible, though it lacks an explicit legend or rule annotation."

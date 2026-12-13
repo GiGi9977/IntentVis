@@ -1,0 +1,181 @@
+run,cond,task,seed,cls,dim,value,status,extra
+plan_main1,E1,probe16_flights_density,seed0,A,rows_preserved,0.0,FAIL,{}
+plan_main1,E1,probe16_flights_density,seed0,B,emphasis_share,,NA,
+plan_main1,E1,probe16_flights_density,seed0,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E1,probe16_flights_density,seed0,D,categorical_colour_distinct,,NA,
+plan_main1,E1,probe16_flights_density,seed0,E,mark_overlap,,NA,
+plan_main1,E1,probe16_flights_density,seed1,A,rows_preserved,0.0,FAIL,{}
+plan_main1,E1,probe16_flights_density,seed1,B,emphasis_share,,NA,
+plan_main1,E1,probe16_flights_density,seed1,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E1,probe16_flights_density,seed1,D,categorical_colour_distinct,,NA,
+plan_main1,E1,probe16_flights_density,seed1,E,mark_overlap,,NA,
+plan_main1,E1,probe16_flights_density,seed2,A,rows_preserved,0.0,FAIL,{}
+plan_main1,E1,probe16_flights_density,seed2,B,emphasis_share,,NA,
+plan_main1,E1,probe16_flights_density,seed2,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E1,probe16_flights_density,seed2,D,categorical_colour_distinct,,NA,
+plan_main1,E1,probe16_flights_density,seed2,E,mark_overlap,,NA,
+plan_main1,E1,probe16_flights_density,seed3,A,rows_preserved,0.0,FAIL,{}
+plan_main1,E1,probe16_flights_density,seed3,B,emphasis_share,,NA,
+plan_main1,E1,probe16_flights_density,seed3,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E1,probe16_flights_density,seed3,D,categorical_colour_distinct,,NA,
+plan_main1,E1,probe16_flights_density,seed3,E,mark_overlap,,NA,
+plan_main1,E2,probe16_flights_density,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main1,E2,probe16_flights_density,seed0,B,emphasis_share,,NA,
+plan_main1,E2,probe16_flights_density,seed0,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E2,probe16_flights_density,seed0,D,categorical_colour_distinct,,NA,
+plan_main1,E2,probe16_flights_density,seed0,E,mark_overlap,,NA,
+plan_main1,E2,probe16_flights_density,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main1,E2,probe16_flights_density,seed1,B,emphasis_share,,NA,
+plan_main1,E2,probe16_flights_density,seed1,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E2,probe16_flights_density,seed1,D,categorical_colour_distinct,,NA,
+plan_main1,E2,probe16_flights_density,seed1,E,mark_overlap,,NA,
+plan_main1,E2,probe16_flights_density,seed2,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main1,E2,probe16_flights_density,seed2,B,emphasis_share,,NA,
+plan_main1,E2,probe16_flights_density,seed2,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 77.5}"
+plan_main1,E2,probe16_flights_density,seed2,D,categorical_colour_distinct,,NA,
+plan_main1,E2,probe16_flights_density,seed2,E,mark_overlap,,NA,
+plan_main1,E2,probe16_flights_density,seed3,A,rows_preserved,1.0,PASS,{}
+plan_main1,E2,probe16_flights_density,seed3,B,emphasis_share,,NA,
+plan_main1,E2,probe16_flights_density,seed3,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E2,probe16_flights_density,seed3,D,categorical_colour_distinct,,NA,
+plan_main1,E2,probe16_flights_density,seed3,E,mark_overlap,,NA,
+plan_main1,E3,probe16_flights_density,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main1,E3,probe16_flights_density,seed0,B,emphasis_share,,NA,
+plan_main1,E3,probe16_flights_density,seed0,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E3,probe16_flights_density,seed0,D,categorical_colour_distinct,,NA,
+plan_main1,E3,probe16_flights_density,seed0,E,mark_overlap,,NA,
+plan_main1,E3,probe16_flights_density,seed1,A,rows_preserved,1.0,PASS,{}
+plan_main1,E3,probe16_flights_density,seed1,B,emphasis_share,,NA,
+plan_main1,E3,probe16_flights_density,seed1,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E3,probe16_flights_density,seed1,D,categorical_colour_distinct,,NA,
+plan_main1,E3,probe16_flights_density,seed1,E,mark_overlap,,NA,
+plan_main1,E3,probe16_flights_density,seed2,A,rows_preserved,1.0,PASS,{}
+plan_main1,E3,probe16_flights_density,seed2,B,emphasis_share,,NA,
+plan_main1,E3,probe16_flights_density,seed2,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E3,probe16_flights_density,seed2,D,categorical_colour_distinct,,NA,
+plan_main1,E3,probe16_flights_density,seed2,E,mark_overlap,,NA,
+plan_main1,E3,probe16_flights_density,seed3,A,rows_preserved,1.0,PASS,{}
+plan_main1,E3,probe16_flights_density,seed3,B,emphasis_share,,NA,
+plan_main1,E3,probe16_flights_density,seed3,C,ordered_colour_monotone,1.0,PASS,"{""lightness_range"": 75.9}"
+plan_main1,E3,probe16_flights_density,seed3,D,categorical_colour_distinct,,NA,
+plan_main1,E3,probe16_flights_density,seed3,E,mark_overlap,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed0,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed0,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed0,C,ordered_colour_monotone,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed0,D,categorical_colour_distinct,2869.473,PASS,"{""min_dE_cvd"": 3576.1, ""n_colours"": 2}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed0,E,mark_overlap,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed1,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed1,C,ordered_colour_monotone,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed1,D,categorical_colour_distinct,2869.91,PASS,"{""min_dE_cvd"": 3426.6, ""n_colours"": 2}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed1,E,mark_overlap,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed2,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed2,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 0}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed2,C,ordered_colour_monotone,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed2,D,categorical_colour_distinct,3198.451,PASS,"{""min_dE_cvd"": 2741.1, ""n_colours"": 2}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed2,E,mark_overlap,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed3,B,emphasis_share,0.037,INFO,"{""n_emphasised_marks"": 8964, ""n_emphasised_ids"": 0}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed3,C,ordered_colour_monotone,,NA,
+plan_main2,E1,probe28_flights_sparse_outliers,seed3,D,categorical_colour_distinct,2869.91,PASS,"{""min_dE_cvd"": 3426.6, ""n_colours"": 2}"
+plan_main2,E1,probe28_flights_sparse_outliers,seed3,E,mark_overlap,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main2,E2,probe28_flights_sparse_outliers,seed0,B,emphasis_share,0.048,INFO,"{""n_emphasised_marks"": 11613, ""n_emphasised_ids"": 11613}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed0,C,ordered_colour_monotone,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed0,D,categorical_colour_distinct,2869.91,PASS,"{""min_dE_cvd"": 3426.6, ""n_colours"": 2}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed0,E,mark_overlap,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed1,B,emphasis_share,0.037,INFO,"{""n_emphasised_marks"": 8945, ""n_emphasised_ids"": 0}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed1,C,ordered_colour_monotone,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed1,D,categorical_colour_distinct,3532.884,PASS,"{""min_dE_cvd"": 3079.4, ""n_colours"": 2}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed1,E,mark_overlap,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed2,A,rows_preserved,1.0,PASS,{}
+plan_main2,E2,probe28_flights_sparse_outliers,seed2,B,emphasis_share,0.079,INFO,"{""n_emphasised_marks"": 19945, ""n_emphasised_ids"": 19945}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed2,C,ordered_colour_monotone,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed2,D,categorical_colour_distinct,3198.451,PASS,"{""min_dE_cvd"": 2741.1, ""n_colours"": 2}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed2,E,mark_overlap,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed3,B,emphasis_share,0.037,INFO,"{""n_emphasised_marks"": 8964, ""n_emphasised_ids"": 0}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed3,C,ordered_colour_monotone,,NA,
+plan_main2,E2,probe28_flights_sparse_outliers,seed3,D,categorical_colour_distinct,2377.594,PASS,"{""min_dE_cvd"": 1661.5, ""n_colours"": 2}"
+plan_main2,E2,probe28_flights_sparse_outliers,seed3,E,mark_overlap,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main2,E3,probe28_flights_sparse_outliers,seed0,B,emphasis_share,0.007,INFO,"{""n_emphasised_marks"": 1709, ""n_emphasised_ids"": 1709}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed0,C,ordered_colour_monotone,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed0,D,categorical_colour_distinct,3566.298,PASS,"{""min_dE_cvd"": 3277.7, ""n_colours"": 2}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed0,E,mark_overlap,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed1,B,emphasis_share,0.0,INFO,"{""n_emphasised_marks"": 10, ""n_emphasised_ids"": 0}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed1,C,ordered_colour_monotone,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed1,D,categorical_colour_distinct,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed1,E,mark_overlap,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed2,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed2,B,emphasis_share,0.0,INFO,"{""n_emphasised_marks"": 21, ""n_emphasised_ids"": 0}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed2,C,ordered_colour_monotone,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed2,D,categorical_colour_distinct,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed2,E,mark_overlap,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed3,B,emphasis_share,0.0,INFO,"{""n_emphasised_marks"": 10, ""n_emphasised_ids"": 0}"
+plan_main2,E3,probe28_flights_sparse_outliers,seed3,C,ordered_colour_monotone,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed3,D,categorical_colour_distinct,,NA,
+plan_main2,E3,probe28_flights_sparse_outliers,seed3,E,mark_overlap,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed0,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main3,E1,probe17_network_cluster_layout,seed0,B,emphasis_share,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed0,C,ordered_colour_monotone,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed0,D,categorical_colour_distinct,763.323,PASS,"{""min_dE_cvd"": 29.4, ""n_colours"": 6}"
+plan_main3,E1,probe17_network_cluster_layout,seed0,E,mark_overlap,0.917,FAIL,{}
+plan_main3,E1,probe17_network_cluster_layout,seed1,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main3,E1,probe17_network_cluster_layout,seed1,B,emphasis_share,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed1,C,ordered_colour_monotone,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed1,D,categorical_colour_distinct,763.323,PASS,"{""min_dE_cvd"": 29.4, ""n_colours"": 7}"
+plan_main3,E1,probe17_network_cluster_layout,seed1,E,mark_overlap,0.992,FAIL,{}
+plan_main3,E1,probe17_network_cluster_layout,seed2,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main3,E1,probe17_network_cluster_layout,seed2,B,emphasis_share,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed2,C,ordered_colour_monotone,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed2,D,categorical_colour_distinct,843.342,PASS,"{""min_dE_cvd"": 57.6, ""n_colours"": 6}"
+plan_main3,E1,probe17_network_cluster_layout,seed2,E,mark_overlap,0.858,FAIL,{}
+plan_main3,E1,probe17_network_cluster_layout,seed3,A,rows_preserved,,UNMEASURED,"{""note"": ""symbols drawn but row ids not recoverable: not measured""}"
+plan_main3,E1,probe17_network_cluster_layout,seed3,B,emphasis_share,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed3,C,ordered_colour_monotone,,NA,
+plan_main3,E1,probe17_network_cluster_layout,seed3,D,categorical_colour_distinct,763.323,PASS,"{""min_dE_cvd"": 29.4, ""n_colours"": 6}"
+plan_main3,E1,probe17_network_cluster_layout,seed3,E,mark_overlap,0.925,FAIL,{}
+plan_main3,E2,probe17_network_cluster_layout,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed0,B,emphasis_share,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed0,C,ordered_colour_monotone,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed0,D,categorical_colour_distinct,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed0,E,mark_overlap,0.0,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed1,A,rows_preserved,1.0,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed1,B,emphasis_share,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed1,C,ordered_colour_monotone,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed1,D,categorical_colour_distinct,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed1,E,mark_overlap,0.017,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed2,A,rows_preserved,1.0,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed2,B,emphasis_share,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed2,C,ordered_colour_monotone,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed2,D,categorical_colour_distinct,843.342,PASS,"{""min_dE_cvd"": 57.6, ""n_colours"": 6}"
+plan_main3,E2,probe17_network_cluster_layout,seed2,E,mark_overlap,0.0,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed3,A,rows_preserved,1.0,PASS,{}
+plan_main3,E2,probe17_network_cluster_layout,seed3,B,emphasis_share,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed3,C,ordered_colour_monotone,,NA,
+plan_main3,E2,probe17_network_cluster_layout,seed3,D,categorical_colour_distinct,843.342,PASS,"{""min_dE_cvd"": 57.6, ""n_colours"": 6}"
+plan_main3,E2,probe17_network_cluster_layout,seed3,E,mark_overlap,0.242,FAIL,{}
+plan_main3,E3,probe17_network_cluster_layout,seed0,A,rows_preserved,1.0,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed0,B,emphasis_share,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed0,C,ordered_colour_monotone,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed0,D,categorical_colour_distinct,469.682,PASS,"{""min_dE_cvd"": 185.5, ""n_colours"": 6}"
+plan_main3,E3,probe17_network_cluster_layout,seed0,E,mark_overlap,0.0,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed1,A,rows_preserved,1.0,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed1,B,emphasis_share,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed1,C,ordered_colour_monotone,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed1,D,categorical_colour_distinct,843.342,PASS,"{""min_dE_cvd"": 57.6, ""n_colours"": 6}"
+plan_main3,E3,probe17_network_cluster_layout,seed1,E,mark_overlap,0.0,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed2,A,rows_preserved,1.0,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed2,B,emphasis_share,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed2,C,ordered_colour_monotone,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed2,D,categorical_colour_distinct,469.682,PASS,"{""min_dE_cvd"": 185.5, ""n_colours"": 6}"
+plan_main3,E3,probe17_network_cluster_layout,seed2,E,mark_overlap,0.067,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed3,A,rows_preserved,1.0,PASS,{}
+plan_main3,E3,probe17_network_cluster_layout,seed3,B,emphasis_share,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed3,C,ordered_colour_monotone,,NA,
+plan_main3,E3,probe17_network_cluster_layout,seed3,D,categorical_colour_distinct,469.682,PASS,"{""min_dE_cvd"": 185.5, ""n_colours"": 6}"
+plan_main3,E3,probe17_network_cluster_layout,seed3,E,mark_overlap,0.033,PASS,{}

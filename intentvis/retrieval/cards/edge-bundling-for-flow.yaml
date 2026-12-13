@@ -1,0 +1,25 @@
+id: edge-bundling-for-flow
+title: Bundle edges to show overall flow, not single edges
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - nodelink
+  problem:
+  - occlusion
+  - hidden_pattern
+  task:
+  - distribution
+  - group
+methods:
+- bundle
+operators:
+- edge_bundling
+- fade_inter_group_edges
+sources:
+- ref: Holten & van Wijk 2009, Force-Directed Edge Bundling for Graph Visualization, Computer Graphics Forum 28(3):983-990,
+    doi:10.1111/j.1467-8659.2009.01450.x
+  locator: force-directed edge bundling reduces clutter and reveals high-level edge patterns
+  evidence: abstract
+guideline: Dense edges hide flow patterns; bundling reveals them but makes individual edges hard to trace, so avoid it when
+  the task is following one edge.

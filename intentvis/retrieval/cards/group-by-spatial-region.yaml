@@ -1,0 +1,27 @@
+id: group-by-spatial-region
+title: Make groups visible by region first, then hue
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - hidden_structure
+  task:
+  - group
+methods:
+- color_by_group
+- relayout
+- facet
+operators:
+- color_by_group
+- facet_by_group
+- relayout_by_group
+sources:
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: 'Ch. 5 identity channel ranking: spatial region > hue > motion > shape'
+  evidence: slides
+guideline: Group membership is read best when members share a spatial region; colour is the next-best cue. Use both when position
+  is free.
+check:
+  metric: group_silhouette_or_distinct_colours
+  op: '>='
+  value: 0.5

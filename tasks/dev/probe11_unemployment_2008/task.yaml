@@ -1,0 +1,383 @@
+id: probe11_unemployment_2008
+split: dev
+probe: true
+author: assistant
+dataset: unemployment_industries
+row_filter: null
+request: Highlight the industries hit hardest by the 2008 crisis.
+scope: whole_chart
+annotated_intent: emphasize
+special_entities:
+  source: given
+  kind: must_emphasize
+  reason: 'largest absolute increase 2007->2009/10: [''Construction'', ''Manufacturing'', ''Wholesale and Retail
+    Trade'']'
+  ids:
+  - Construction-2000-1
+  - Construction-2000-2
+  - Construction-2000-3
+  - Construction-2000-4
+  - Construction-2000-5
+  - Construction-2000-6
+  - Construction-2000-7
+  - Construction-2000-8
+  - Construction-2000-9
+  - Construction-2000-10
+  - Construction-2000-11
+  - Construction-2000-12
+  - Construction-2001-1
+  - Construction-2001-2
+  - Construction-2001-3
+  - Construction-2001-4
+  - Construction-2001-5
+  - Construction-2001-6
+  - Construction-2001-7
+  - Construction-2001-8
+  - Construction-2001-9
+  - Construction-2001-10
+  - Construction-2001-11
+  - Construction-2001-12
+  - Construction-2002-1
+  - Construction-2002-2
+  - Construction-2002-3
+  - Construction-2002-4
+  - Construction-2002-5
+  - Construction-2002-6
+  - Construction-2002-7
+  - Construction-2002-8
+  - Construction-2002-9
+  - Construction-2002-10
+  - Construction-2002-11
+  - Construction-2002-12
+  - Construction-2003-1
+  - Construction-2003-2
+  - Construction-2003-3
+  - Construction-2003-4
+  - Construction-2003-5
+  - Construction-2003-6
+  - Construction-2003-7
+  - Construction-2003-8
+  - Construction-2003-9
+  - Construction-2003-10
+  - Construction-2003-11
+  - Construction-2003-12
+  - Construction-2004-1
+  - Construction-2004-2
+  - Construction-2004-3
+  - Construction-2004-4
+  - Construction-2004-5
+  - Construction-2004-6
+  - Construction-2004-7
+  - Construction-2004-8
+  - Construction-2004-9
+  - Construction-2004-10
+  - Construction-2004-11
+  - Construction-2004-12
+  - Construction-2005-1
+  - Construction-2005-2
+  - Construction-2005-3
+  - Construction-2005-4
+  - Construction-2005-5
+  - Construction-2005-6
+  - Construction-2005-7
+  - Construction-2005-8
+  - Construction-2005-9
+  - Construction-2005-10
+  - Construction-2005-11
+  - Construction-2005-12
+  - Construction-2006-1
+  - Construction-2006-2
+  - Construction-2006-3
+  - Construction-2006-4
+  - Construction-2006-5
+  - Construction-2006-6
+  - Construction-2006-7
+  - Construction-2006-8
+  - Construction-2006-9
+  - Construction-2006-10
+  - Construction-2006-11
+  - Construction-2006-12
+  - Construction-2007-1
+  - Construction-2007-2
+  - Construction-2007-3
+  - Construction-2007-4
+  - Construction-2007-5
+  - Construction-2007-6
+  - Construction-2007-7
+  - Construction-2007-8
+  - Construction-2007-9
+  - Construction-2007-10
+  - Construction-2007-11
+  - Construction-2007-12
+  - Construction-2008-1
+  - Construction-2008-2
+  - Construction-2008-3
+  - Construction-2008-4
+  - Construction-2008-5
+  - Construction-2008-6
+  - Construction-2008-7
+  - Construction-2008-8
+  - Construction-2008-9
+  - Construction-2008-10
+  - Construction-2008-11
+  - Construction-2008-12
+  - Construction-2009-1
+  - Construction-2009-2
+  - Construction-2009-3
+  - Construction-2009-4
+  - Construction-2009-5
+  - Construction-2009-6
+  - Construction-2009-7
+  - Construction-2009-8
+  - Construction-2009-9
+  - Construction-2009-10
+  - Construction-2009-11
+  - Construction-2009-12
+  - Construction-2010-1
+  - Construction-2010-2
+  - Manufacturing-2000-1
+  - Manufacturing-2000-2
+  - Manufacturing-2000-3
+  - Manufacturing-2000-4
+  - Manufacturing-2000-5
+  - Manufacturing-2000-6
+  - Manufacturing-2000-7
+  - Manufacturing-2000-8
+  - Manufacturing-2000-9
+  - Manufacturing-2000-10
+  - Manufacturing-2000-11
+  - Manufacturing-2000-12
+  - Manufacturing-2001-1
+  - Manufacturing-2001-2
+  - Manufacturing-2001-3
+  - Manufacturing-2001-4
+  - Manufacturing-2001-5
+  - Manufacturing-2001-6
+  - Manufacturing-2001-7
+  - Manufacturing-2001-8
+  - Manufacturing-2001-9
+  - Manufacturing-2001-10
+  - Manufacturing-2001-11
+  - Manufacturing-2001-12
+  - Manufacturing-2002-1
+  - Manufacturing-2002-2
+  - Manufacturing-2002-3
+  - Manufacturing-2002-4
+  - Manufacturing-2002-5
+  - Manufacturing-2002-6
+  - Manufacturing-2002-7
+  - Manufacturing-2002-8
+  - Manufacturing-2002-9
+  - Manufacturing-2002-10
+  - Manufacturing-2002-11
+  - Manufacturing-2002-12
+  - Manufacturing-2003-1
+  - Manufacturing-2003-2
+  - Manufacturing-2003-3
+  - Manufacturing-2003-4
+  - Manufacturing-2003-5
+  - Manufacturing-2003-6
+  - Manufacturing-2003-7
+  - Manufacturing-2003-8
+  - Manufacturing-2003-9
+  - Manufacturing-2003-10
+  - Manufacturing-2003-11
+  - Manufacturing-2003-12
+  - Manufacturing-2004-1
+  - Manufacturing-2004-2
+  - Manufacturing-2004-3
+  - Manufacturing-2004-4
+  - Manufacturing-2004-5
+  - Manufacturing-2004-6
+  - Manufacturing-2004-7
+  - Manufacturing-2004-8
+  - Manufacturing-2004-9
+  - Manufacturing-2004-10
+  - Manufacturing-2004-11
+  - Manufacturing-2004-12
+  - Manufacturing-2005-1
+  - Manufacturing-2005-2
+  - Manufacturing-2005-3
+  - Manufacturing-2005-4
+  - Manufacturing-2005-5
+  - Manufacturing-2005-6
+  - Manufacturing-2005-7
+  - Manufacturing-2005-8
+  - Manufacturing-2005-9
+  - Manufacturing-2005-10
+  - Manufacturing-2005-11
+  - Manufacturing-2005-12
+  - Manufacturing-2006-1
+  - Manufacturing-2006-2
+  - Manufacturing-2006-3
+  - Manufacturing-2006-4
+  - Manufacturing-2006-5
+  - Manufacturing-2006-6
+  - Manufacturing-2006-7
+  - Manufacturing-2006-8
+  - Manufacturing-2006-9
+  - Manufacturing-2006-10
+  - Manufacturing-2006-11
+  - Manufacturing-2006-12
+  - Manufacturing-2007-1
+  - Manufacturing-2007-2
+  - Manufacturing-2007-3
+  - Manufacturing-2007-4
+  - Manufacturing-2007-5
+  - Manufacturing-2007-6
+  - Manufacturing-2007-7
+  - Manufacturing-2007-8
+  - Manufacturing-2007-9
+  - Manufacturing-2007-10
+  - Manufacturing-2007-11
+  - Manufacturing-2007-12
+  - Manufacturing-2008-1
+  - Manufacturing-2008-2
+  - Manufacturing-2008-3
+  - Manufacturing-2008-4
+  - Manufacturing-2008-5
+  - Manufacturing-2008-6
+  - Manufacturing-2008-7
+  - Manufacturing-2008-8
+  - Manufacturing-2008-9
+  - Manufacturing-2008-10
+  - Manufacturing-2008-11
+  - Manufacturing-2008-12
+  - Manufacturing-2009-1
+  - Manufacturing-2009-2
+  - Manufacturing-2009-3
+  - Manufacturing-2009-4
+  - Manufacturing-2009-5
+  - Manufacturing-2009-6
+  - Manufacturing-2009-7
+  - Manufacturing-2009-8
+  - Manufacturing-2009-9
+  - Manufacturing-2009-10
+  - Manufacturing-2009-11
+  - Manufacturing-2009-12
+  - Manufacturing-2010-1
+  - Manufacturing-2010-2
+  - Wholesale and Retail Trade-2000-1
+  - Wholesale and Retail Trade-2000-2
+  - Wholesale and Retail Trade-2000-3
+  - Wholesale and Retail Trade-2000-4
+  - Wholesale and Retail Trade-2000-5
+  - Wholesale and Retail Trade-2000-6
+  - Wholesale and Retail Trade-2000-7
+  - Wholesale and Retail Trade-2000-8
+  - Wholesale and Retail Trade-2000-9
+  - Wholesale and Retail Trade-2000-10
+  - Wholesale and Retail Trade-2000-11
+  - Wholesale and Retail Trade-2000-12
+  - Wholesale and Retail Trade-2001-1
+  - Wholesale and Retail Trade-2001-2
+  - Wholesale and Retail Trade-2001-3
+  - Wholesale and Retail Trade-2001-4
+  - Wholesale and Retail Trade-2001-5
+  - Wholesale and Retail Trade-2001-6
+  - Wholesale and Retail Trade-2001-7
+  - Wholesale and Retail Trade-2001-8
+  - Wholesale and Retail Trade-2001-9
+  - Wholesale and Retail Trade-2001-10
+  - Wholesale and Retail Trade-2001-11
+  - Wholesale and Retail Trade-2001-12
+  - Wholesale and Retail Trade-2002-1
+  - Wholesale and Retail Trade-2002-2
+  - Wholesale and Retail Trade-2002-3
+  - Wholesale and Retail Trade-2002-4
+  - Wholesale and Retail Trade-2002-5
+  - Wholesale and Retail Trade-2002-6
+  - Wholesale and Retail Trade-2002-7
+  - Wholesale and Retail Trade-2002-8
+  - Wholesale and Retail Trade-2002-9
+  - Wholesale and Retail Trade-2002-10
+  - Wholesale and Retail Trade-2002-11
+  - Wholesale and Retail Trade-2002-12
+  - Wholesale and Retail Trade-2003-1
+  - Wholesale and Retail Trade-2003-2
+  - Wholesale and Retail Trade-2003-3
+  - Wholesale and Retail Trade-2003-4
+  - Wholesale and Retail Trade-2003-5
+  - Wholesale and Retail Trade-2003-6
+  - Wholesale and Retail Trade-2003-7
+  - Wholesale and Retail Trade-2003-8
+  - Wholesale and Retail Trade-2003-9
+  - Wholesale and Retail Trade-2003-10
+  - Wholesale and Retail Trade-2003-11
+  - Wholesale and Retail Trade-2003-12
+  - Wholesale and Retail Trade-2004-1
+  - Wholesale and Retail Trade-2004-2
+  - Wholesale and Retail Trade-2004-3
+  - Wholesale and Retail Trade-2004-4
+  - Wholesale and Retail Trade-2004-5
+  - Wholesale and Retail Trade-2004-6
+  - Wholesale and Retail Trade-2004-7
+  - Wholesale and Retail Trade-2004-8
+  - Wholesale and Retail Trade-2004-9
+  - Wholesale and Retail Trade-2004-10
+  - Wholesale and Retail Trade-2004-11
+  - Wholesale and Retail Trade-2004-12
+  - Wholesale and Retail Trade-2005-1
+  - Wholesale and Retail Trade-2005-2
+  - Wholesale and Retail Trade-2005-3
+  - Wholesale and Retail Trade-2005-4
+  - Wholesale and Retail Trade-2005-5
+  - Wholesale and Retail Trade-2005-6
+  - Wholesale and Retail Trade-2005-7
+  - Wholesale and Retail Trade-2005-8
+  - Wholesale and Retail Trade-2005-9
+  - Wholesale and Retail Trade-2005-10
+  - Wholesale and Retail Trade-2005-11
+  - Wholesale and Retail Trade-2005-12
+  - Wholesale and Retail Trade-2006-1
+  - Wholesale and Retail Trade-2006-2
+  - Wholesale and Retail Trade-2006-3
+  - Wholesale and Retail Trade-2006-4
+  - Wholesale and Retail Trade-2006-5
+  - Wholesale and Retail Trade-2006-6
+  - Wholesale and Retail Trade-2006-7
+  - Wholesale and Retail Trade-2006-8
+  - Wholesale and Retail Trade-2006-9
+  - Wholesale and Retail Trade-2006-10
+  - Wholesale and Retail Trade-2006-11
+  - Wholesale and Retail Trade-2006-12
+  - Wholesale and Retail Trade-2007-1
+  - Wholesale and Retail Trade-2007-2
+  - Wholesale and Retail Trade-2007-3
+  - Wholesale and Retail Trade-2007-4
+  - Wholesale and Retail Trade-2007-5
+  - Wholesale and Retail Trade-2007-6
+  - Wholesale and Retail Trade-2007-7
+  - Wholesale and Retail Trade-2007-8
+  - Wholesale and Retail Trade-2007-9
+  - Wholesale and Retail Trade-2007-10
+  - Wholesale and Retail Trade-2007-11
+  - Wholesale and Retail Trade-2007-12
+  - Wholesale and Retail Trade-2008-1
+  - Wholesale and Retail Trade-2008-2
+  - Wholesale and Retail Trade-2008-3
+  - Wholesale and Retail Trade-2008-4
+  - Wholesale and Retail Trade-2008-5
+  - Wholesale and Retail Trade-2008-6
+  - Wholesale and Retail Trade-2008-7
+  - Wholesale and Retail Trade-2008-8
+  - Wholesale and Retail Trade-2008-9
+  - Wholesale and Retail Trade-2008-10
+  - Wholesale and Retail Trade-2008-11
+  - Wholesale and Retail Trade-2008-12
+  - Wholesale and Retail Trade-2009-1
+  - Wholesale and Retail Trade-2009-2
+  - Wholesale and Retail Trade-2009-3
+  - Wholesale and Retail Trade-2009-4
+  - Wholesale and Retail Trade-2009-5
+  - Wholesale and Retail Trade-2009-6
+  - Wholesale and Retail Trade-2009-7
+  - Wholesale and Retail Trade-2009-8
+  - Wholesale and Retail Trade-2009-9
+  - Wholesale and Retail Trade-2009-10
+  - Wholesale and Retail Trade-2009-11
+  - Wholesale and Retail Trade-2009-12
+  - Wholesale and Retail Trade-2010-1
+  - Wholesale and Retail Trade-2010-2
+is_conflict: false
+eval: manual

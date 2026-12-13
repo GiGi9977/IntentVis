@@ -1,0 +1,26 @@
+id: jitter-only-on-discrete-axes
+title: Displace marks only along axes that carry no exact value
+kind: constraint
+strength: hard
+applies_when:
+  chart:
+  - scatter
+  data:
+    position_encodes: value
+forbids:
+- bounded_jitter
+sources:
+- ref: Ellis & Dix 2007, A Taxonomy of Clutter Reduction for Information Visualisation, IEEE TVCG 13(6):1216-1223, doi:10.1109/TVCG.2007.70535
+  locator: 'spatial distortion: point displacement trades exact spatial information for less overlap'
+  evidence: unverified
+- ref: 'Moritz et al. 2019, Formalizing Visualization Design Knowledge as Constraints (Draco), IEEE TVCG 25(1):438-448, doi:10.1109/TVCG.2018.2865240;
+    rules: github.com/uwdata/draco asp/{hard,soft}.lp'
+  locator: 'soft rule x_y_raw: raw data on discrete x and y occludes (jitter target case)'
+  evidence: rule_file
+- ref: 'Diehl et al. 2018, VisGuides: A Forum for Discussing Visualization Guidelines, EuroVis Short Papers, doi:10.2312/eurovisshort.20181079;
+    forum threads at visguides.org'
+  locator: thread t/1390 lists jitter for discrete-valued overplotting
+  evidence: forum
+guideline: Jitter changes positions; it is acceptable only where position is categorical/discrete. On quantitative value axes
+  it misstates values.
+operationalization: forbidden whenever position encodes quantitative values (our rule; discrete-axis jitter not implemented)

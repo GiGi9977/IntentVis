@@ -1,0 +1,28 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 560,
+  "height": 420,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "mark": "rect",
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": "Year"
+    },
+    "y": {
+      "field": "country",
+      "type": "nominal",
+      "title": null
+    },
+    "color": {
+      "field": "life_expectancy",
+      "aggregate": "mean",
+      "type": "quantitative",
+      "title": "Life expectancy (years)"
+    }
+  }
+}

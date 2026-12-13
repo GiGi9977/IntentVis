@@ -1,0 +1,10 @@
+# E1 — direct edit: the LLM rewrites the Vega-Lite spec straight from the request.
+name: E1-direct
+description: Request -> LLM edits the spec in one step. No intent inference, no goals, no retrieval, no goal iteration.
+model_profile: smoke          # profile in configs/models.yaml (dated model snapshot)
+intent: false                 # no Localize / Categorize / Goal step
+rag: false                    # no design-guideline retrieval
+goal_rounds: 0                # no measurement-driven revision
+exec_retries: 2               # compile/render-error retries
+prompts:                      # files in intentvis/llm/prompts/
+  edit: oneshot_edit.md

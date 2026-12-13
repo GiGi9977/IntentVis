@@ -1,0 +1,30 @@
+id: bank-aspect-ratio
+title: Choose aspect ratio so slopes are readable
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - line
+  - scatter
+  problem:
+  - scale
+  - hidden_pattern
+  task:
+  - trend
+operators:
+- aspect_ratio
+sources:
+- ref: Heer & Agrawala 2006, Multi-Scale Banking to 45 Degrees, IEEE TVCG, doi:10.1109/TVCG.2006.163
+  locator: banking to 45 degrees
+  evidence: bibliography_only
+- ref: Cleveland 1985, The Elements of Graphing Data, Wadsworth
+  locator: banking
+  evidence: secondary
+- ref: Micallef, Palmas, Oulasvirta & Weinkauf 2017, Towards Perceptual Optimization of the Visual Design of Scatterplots,
+    IEEE TVCG 23(6):1588-1599, doi:10.1109/TVCG.2017.2674978
+  locator: 'Sec. 3: aspect ratio affects perceived correlation'
+  evidence: full_text
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: 'rule two-thirds-height: data should fill about 2/3 of the y extent'
+  evidence: rule_file
+guideline: Flattened or over-steep lines hide change; adjust width/height so the important slopes are near 45 degrees.

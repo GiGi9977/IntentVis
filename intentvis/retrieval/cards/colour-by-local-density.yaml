@@ -1,0 +1,47 @@
+id: colour-by-local-density
+title: Encode overlap density with a sequential colour
+kind: recommend
+strength: soft
+applies_when:
+  chart:
+  - scatter
+  problem:
+  - occlusion
+  - hidden_pattern
+  task:
+  - distribution
+  - trend
+methods:
+- density_color
+operators:
+- color_by_local_density
+sources:
+- ref: Carr, Littlefield, Nicholson & Littlefield 1987, Scatterplot Matrix Techniques for Large N, JASA 82(398):424-436, doi:10.2307/2289444
+  locator: hexagon binning maps counts to a sequential scale to expose density hidden by overplotting
+  evidence: secondary
+- ref: 'Mayorga & Gleicher 2013, Splatterplots: Overcoming Overdraw in Scatter Plots, IEEE TVCG 19(9):1526-1538, doi:10.1109/TVCG.2013.65'
+  locator: 'abstract: represent density explicitly while keeping outliers'
+  evidence: abstract
+- ref: 'Harrower & Brewer 2003, ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps, The Cartographic Journal
+    40(1):27-37, doi:10.1179/000870403235002042'
+  locator: sequential schemes for ordered low-to-high data
+  evidence: abstract
+- ref: 'Liu & Heer 2018, Somewhere Over the Rainbow: An Empirical Assessment of Quantitative Colormaps, ACM CHI 2018, doi:10.1145/3173574.3174172'
+  locator: 'abstract: prior work advocates ramping in luminance; perceptually uniform multi-hue colormaps (e.g. viridis) evaluated'
+  evidence: abstract
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: 'Ch. 10 colour: small marks need high saturation / strong contrast to be seen'
+  evidence: slides
+- ref: Cleveland 1985, The Elements of Graphing Data, Wadsworth
+  locator: logarithms for data spanning orders of magnitude
+  evidence: secondary
+guideline: 'Show how many marks share a location with an ordered colour ramp instead of a uniform colour. Use a perceptually
+  uniform sequential ramp that changes strongly in lightness (e.g. viridis, magma, cividis, or a single hue with a wide light-to-dark
+  range). The low end must still contrast with the background so the sparsest marks stay visible (small marks need strong colour).
+  When counts span orders of magnitude, map them to colour on a log scale so the whole ramp is used across the plot.'
+operationalization: keep every point and colour it by local count (points-preserving variant of binning, ours); dense drawn
+  on top; checked by the effective number of lightness levels over the plotted area (>= 5, ours)
+check:
+  metric: density_colour_spread
+  op: '>='
+  value: 0.5

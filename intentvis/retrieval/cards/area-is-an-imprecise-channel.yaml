@@ -1,0 +1,24 @@
+id: area-is-an-imprecise-channel
+title: Area gives rough size comparisons only
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - encoding_mismatch
+  task:
+  - compare
+methods:
+- annotate
+operators:
+- label_values
+- change_mark
+sources:
+- ref: Cleveland & McGill 1984, Graphical Perception, JASA 79(387):531-554, doi:10.1080/01621459.1984.10478080
+  locator: 'accuracy ranking: position and length are judged more accurately than area'
+  evidence: abstract
+- ref: Heer & Bostock 2010, Crowdsourcing Graphical Perception - Using Mechanical Turk to Assess Visualization Design, CHI 2010:203-212,
+    doi:10.1145/1753326.1753357
+  locator: replicates Cleveland & McGill and adds rectangular-area judgments (treemap / cartogram-like encodings)
+  evidence: abstract
+guideline: If the user cannot read how much of something there is and it is drawn as the area of marks, move it to length or
+  position (e.g. bars), or keep the area and add the value as text. Do not just make the marks bigger.

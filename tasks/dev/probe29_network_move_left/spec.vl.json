@@ -1,0 +1,150 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 500,
+  "height": 500,
+  "background": "white",
+  "data": {
+    "name": "table"
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'edge'"
+        },
+        {
+          "lookup": "src",
+          "from": {
+            "data": {
+              "name": "table"
+            },
+            "key": "id",
+            "fields": [
+              "x",
+              "y"
+            ]
+          },
+          "as": [
+            "sx",
+            "sy"
+          ]
+        },
+        {
+          "lookup": "dst",
+          "from": {
+            "data": {
+              "name": "table"
+            },
+            "key": "id",
+            "fields": [
+              "x",
+              "y"
+            ]
+          },
+          "as": [
+            "tx",
+            "ty"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 0.5,
+        "opacity": 0.25,
+        "color": "#888"
+      },
+      "encoding": {
+        "x": {
+          "field": "sx",
+          "type": "quantitative",
+          "axis": null,
+          "scale": {
+            "domain": [
+              -2,
+              102
+            ],
+            "nice": false,
+            "zero": false
+          }
+        },
+        "y": {
+          "field": "sy",
+          "type": "quantitative",
+          "axis": null,
+          "scale": {
+            "domain": [
+              -2,
+              102
+            ],
+            "nice": false,
+            "zero": false
+          }
+        },
+        "x2": {
+          "field": "tx"
+        },
+        "y2": {
+          "field": "ty"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind === 'node'"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "size": 150,
+        "opacity": 0.9,
+        "stroke": "white",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "axis": null,
+          "scale": {
+            "domain": [
+              -2,
+              102
+            ],
+            "nice": false,
+            "zero": false
+          }
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative",
+          "axis": null,
+          "scale": {
+            "domain": [
+              -2,
+              102
+            ],
+            "nice": false,
+            "zero": false
+          }
+        },
+        "tooltip": [
+          {
+            "field": "iata"
+          },
+          {
+            "field": "name"
+          },
+          {
+            "field": "country"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

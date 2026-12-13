@@ -1,0 +1,16 @@
+id: probe10_stocks_growth
+split: dev
+probe: true
+author: assistant
+dataset: stocks
+row_filter: null
+request: Make the growth more obvious.
+scope: whole_chart
+annotated_intent: compare
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+eval: manual

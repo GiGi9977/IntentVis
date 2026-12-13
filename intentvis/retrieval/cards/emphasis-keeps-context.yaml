@@ -1,0 +1,21 @@
+id: emphasis-keeps-context
+title: Emphasise by fading, not by deleting
+kind: constraint
+strength: hard
+applies_when:
+  problem:
+  - low_salience
+  task:
+  - locate
+  - compare
+  - anomaly
+forbids:
+- sample_or_filter
+sources:
+- ref: Ellis & Dix 2007, A Taxonomy of Clutter Reduction for Information Visualisation, IEEE TVCG 13(6):1216-1223, doi:10.1109/TVCG.2007.70535
+  locator: filtering/sampling lose points and context (criteria trade-off)
+  evidence: unverified
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: focus+context
+  evidence: slides
+guideline: Removing the other items destroys the reference the target is compared against; mute them instead.

@@ -1,0 +1,17 @@
+id: no-inverted-or-dual-axes
+title: No inverted value axes or dual y-axes
+kind: constraint
+strength: hard
+applies_when: {}
+forbid_text:
+- inverting a value axis (unless a domain convention, e.g. magnitudes in astronomy)
+- dual y-axes
+sources:
+- ref: Pandey, Rall, Satterthwaite, Nov & Bertini 2015, How Deceptive are Deceptive Visualizations?, ACM CHI 2015:1469-1478,
+    doi:10.1145/2702123.2702608
+  locator: inverted axis reverses the perceived message
+  evidence: unverified
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: rule no-dual-y-axes
+  evidence: rule_file
+guideline: Inversions and dual axes invite misreading; keep domain conventions as they are.

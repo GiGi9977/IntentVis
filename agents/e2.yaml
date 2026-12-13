@@ -1,0 +1,13 @@
+# E2 — intent inference: infer target, task, problems and GOALS first, then edit; revise until the
+# goals measured on the rendered chart are met.
+name: E2-intent
+description: Intent inference (Localize, Categorize, Goal) -> LLM edits the spec with the intent -> render, measure goals, feed failures back.
+model_profile: smoke
+intent: true
+rag: false
+goal_rounds: 2                # max revisions driven by failed goal measurements
+exec_retries: 2
+prompts:
+  understand: intent_understand.md
+  plan: plan.md                   # design plan from intent + data context (+ cards in E3)
+  edit: intent_edit.md

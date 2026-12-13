@@ -1,0 +1,36 @@
+id: probe05_diamonds_pileup
+split: dev
+probe: true
+author: assistant
+dataset: diamonds
+row_filter: null
+request: The expensive ones all pile up. I can't see how price spreads out.
+scope: whole_chart
+annotated_intent: declutter
+special_entities:
+  source: given
+  kind: must_stay_visible
+  reason: price outliers vs carat trend
+  ids:
+  - d51369
+  - d27635
+  - d27226
+  - d26998
+  - d26660
+  - d27530
+  - d27457
+  - d26483
+  - d27349
+  - d26549
+  - d16283
+  - d41918
+  - d27415
+  - d19339
+  - d19346
+  - d17196
+  - d23644
+  - d15684
+  - d14138
+  - d21758
+is_conflict: false
+eval: auto

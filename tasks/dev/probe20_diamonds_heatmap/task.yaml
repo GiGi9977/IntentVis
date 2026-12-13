@@ -1,0 +1,16 @@
+id: probe20_diamonds_heatmap
+split: dev
+probe: true
+author: assistant
+dataset: diamonds
+row_filter: null
+request: I can't tell which combinations are the expensive ones. Can you make them stand out?
+scope: whole_chart
+annotated_intent: restyle
+special_entities:
+  source: given
+  kind: none
+  reason: ''
+  ids: []
+is_conflict: false
+eval: manual

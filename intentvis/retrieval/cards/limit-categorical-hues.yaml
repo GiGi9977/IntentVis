@@ -1,0 +1,32 @@
+id: limit-categorical-hues
+title: Keep categorical colours to about ten
+kind: recommend
+strength: soft
+applies_when:
+  problem:
+  - hidden_structure
+  - encoding_mismatch
+  - occlusion
+  data:
+    color_categories_gt: 10
+operators:
+- merge_categories
+- facet_by_group
+- label_targets
+forbids: []
+sources:
+- ref: 'Yang, Gyarmati, Zeng & Moritz 2023, Draco 2: An Extensible Platform to Model Visualization Design, arXiv:2308.14247;
+    rules: github.com/cmudig/draco2 draco/asp/{hard,soft}.lp'
+  locator: soft rule high_cardinality_categorical_grt10
+  evidence: rule_file
+- ref: 'Moritz et al. 2019, Formalizing Visualization Design Knowledge as Constraints (Draco), IEEE TVCG 25(1):438-448, doi:10.1109/TVCG.2018.2865240;
+    rules: github.com/uwdata/draco asp/{hard,soft}.lp'
+  locator: hard rule color_with_cardinality_gt_twenty
+  evidence: rule_file
+- ref: 'McNutt & Kindlmann 2018, Linting for Visualization (VisGuides workshop); rules: github.com/mcnuttandrew/vislint_mpl'
+  locator: rule max-colors (10)
+  evidence: rule_file
+- ref: Munzner 2014, Visualization Analysis and Design, CRC Press
+  locator: about 6-12 distinguishable hues for small marks
+  evidence: slides
+guideline: 'Beyond about ten categories hues stop being distinguishable: merge small categories, facet, or label directly.'

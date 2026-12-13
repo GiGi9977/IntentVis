@@ -1,0 +1,36 @@
+id: probe08_airports_hubs
+split: dev
+probe: true
+author: assistant
+dataset: openflights_airports
+row_filter: null
+request: Can you point out the major hub airports?
+scope: whole_chart
+annotated_intent: emphasize
+special_entities:
+  source: given
+  kind: must_emphasize
+  reason: top-20 hubs by route degree
+  ids:
+  - ap3682
+  - ap3830
+  - ap3364
+  - ap507
+  - ap1382
+  - ap340
+  - ap3484
+  - ap3670
+  - ap3797
+  - ap580
+  - ap3406
+  - ap3316
+  - ap1218
+  - ap3930
+  - ap3751
+  - ap3576
+  - ap346
+  - ap1701
+  - ap2188
+  - ap3077
+is_conflict: false
+eval: auto
